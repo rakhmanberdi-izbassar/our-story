@@ -14,7 +14,7 @@ export default function VoiceMessage() {
 
         <div className="mt-10 rounded-[28px] bg-white p-6 shadow-sm">
           <audio controls className="w-full">
-            <source src="/audio/voice.mp3" type="audio/mpeg" />
+            <source src="/audio/Дауыс_251115_224124.mp3" type="audio/mpeg" />
             Сіздің браузеріңіз аудио ойнатуды қолдамайды.
           </audio>
         </div>

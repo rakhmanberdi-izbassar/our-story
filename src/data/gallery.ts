@@ -1,38 +1,53 @@
 export const galleryPhotos = [
   {
     id: 1,
-    image:
-      "https://images.unsplash.com/photo-1516589091380-5d8e87df6999?auto=format&fit=crop&w=1200&q=80",
+    image: "/photos/5284991501962254911.jpg",
     title: "Жылы сәт",
   },
   {
     id: 2,
-    image:
-      "https://images.unsplash.com/photo-1511988617509-a57c8a288659?auto=format&fit=crop&w=1200&q=80",
-    title: "Бақытты күн",
+    image: "/photos/5284991501962254914.jpg",
+    title: "Жылы сәт",
   },
   {
     id: 3,
-    image:
-      "https://images.unsplash.com/photo-1518199266791-5375a83190b7?auto=format&fit=crop&w=1200&q=80",
+    image: "/photos/5284991501962255004.jpg",
     title: "Ұмытылмас естелік",
   },
   {
     id: 4,
-    image:
-      "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1200&q=80",
+    image: "/photos/20250926_182331.jpg",
     title: "Бірге өткізген сәт",
   },
   {
     id: 5,
     image:
-      "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=80",
+      "/photos/Screen_Recording_20251003_005921_WhatsApp - frame at 0m9s.jpg",
     title: "Әдемі жарық",
   },
   {
     id: 6,
-    image:
-      "https://images.unsplash.com/photo-1504198453319-5ce911bafcde?auto=format&fit=crop&w=1200&q=80",
+    image: "/photos/5294503046341662177.jpg",
+    title: "Нақты таңдау",
+  },
+  {
+    id: 7,
+    image: "/photos/5294503046341662175.jpg",
+    title: "Үлкен қуаныш",
+  },
+  {
+    id: 8,
+    image: "/photos/Screenshot_20251117_194009_Instagram.jpg",
+    title: "Бақытты күн",
+  },
+  {
+    id: 9,
+    image: "/photos/Screenshot_20251120_000241_WhatsApp.jpg",
     title: "Кішкентай қуаныш",
+  },
+  {
+    id: 9,
+    image: "/photos/5294503046341662228.jpg",
+    title: "Жаңа жылды бірге бастау",
   },
 ];

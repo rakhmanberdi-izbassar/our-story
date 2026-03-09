@@ -3,7 +3,6 @@ import LoveCounter from "./components/LoveCounter";
 import Timeline from "./components/Timeline";
 import Gallery from "./components/Gallery";
 import MusicSection from "./components/MusicSection";
-import MemoryMap from "./components/MemoryMap";
 import VoiceMessage from "./components/VoiceMessage";
 import LoveReasons from "./components/LoveReasons";
 import TimeCapsule from "./components/TimeCapsule";
@@ -21,7 +20,6 @@ export default function App() {
         <Timeline />
         <Gallery />
         <MusicSection />
-        <MemoryMap />
         <VoiceMessage />
         <LoveReasons />
         <TimeCapsule />
