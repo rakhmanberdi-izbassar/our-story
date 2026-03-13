@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 
-const SECRET = "12072025";
+const SECRET = "32072025";
 
 export default function LoveLockScreen({
   children,
