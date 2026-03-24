@@ -46,8 +46,16 @@ export const galleryPhotos = [
     title: "Кішкентай қуаныш",
   },
   {
-    id: 9,
+    id: 10,
     image: "/photos/5294503046341662228.jpg",
     title: "Жаңа жылды бірге бастау",
+  },
+
+  {
+    id: 11,
+    type: "video",
+    image: "https://img.youtube.com/vi/ia9-FiNnvbw/maxresdefault.jpg",
+    videoUrl: "https://www.youtube.com/embed/ia9-FiNnvbw",
+    title: "Алғашқы тренд",
   },
 ];
