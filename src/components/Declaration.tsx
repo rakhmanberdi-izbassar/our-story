@@ -145,7 +145,7 @@ export default function Declaration() {
           </div>
         </div>
         <a
-        href="/public/docs/declaration.pdf"
+        href="docs/declaration.pdf"
         download
         className="mt-6 inline-block rounded-xl bg-rose-500 px-4 py-2 text-white"
         >
