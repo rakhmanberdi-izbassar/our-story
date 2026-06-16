@@ -7,6 +7,22 @@ type SelectedItem =
   | { type: "video"; src: string }
   | null;
 
+function getEmbedUrl(url: string) {
+  const normalizedUrl = url.trim();
+
+  if (/^https?:\/\/([^/]+\.)?youtube\.com\/embed\//.test(normalizedUrl)) {
+    return normalizedUrl;
+  }
+
+  const match = normalizedUrl.match(
+    /(?:youtube\.com\/(?:watch\?v=|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/,
+  );
+
+  return match
+    ? `https://www.youtube.com/embed/${match[1]}`
+    : normalizedUrl;
+}
+
 export default function Gallery() {
   const [selectedItem, setSelectedItem] = useState<SelectedItem>(null);
 
@@ -35,7 +51,7 @@ export default function Gallery() {
               onClick={() =>
                 setSelectedItem(
                   item.type === "video"
-                    ? { type: "video", src: item.videoUrl }
+                    ? { type: "video", src: getEmbedUrl(item.videoUrl) }
                     : { type: "image", src: item.image },
                 )
               }

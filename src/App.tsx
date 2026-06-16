@@ -10,6 +10,7 @@ import SecretLetter from "./components/SecretLetter";
 import FutureDreams from "./components/FutureDreams";
 import FinalSection from "./components/FinalSection";
 import LoveLockScreen from "./components/LoveLockScreen";
+import Declaration from "./components/Declaration";
 
 export default function App() {
   return (
@@ -25,6 +26,7 @@ export default function App() {
         <TimeCapsule />
         <SecretLetter />
         <FutureDreams />
+        <Declaration/>
         <FinalSection />
       </LoveLockScreen>
     </main>

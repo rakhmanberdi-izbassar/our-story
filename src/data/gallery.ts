@@ -58,4 +58,40 @@ export const galleryPhotos = [
     videoUrl: "https://www.youtube.com/embed/ia9-FiNnvbw",
     title: "Алғашқы тренд",
   },
+  {
+    id: 12,
+    type: "video",
+    image: "https://img.youtube.com/vi/yVdccW3dWRA/maxresdefault.jpg",
+    videoUrl: "https://youtube.com/shorts/yVdccW3dWRA",
+    title: "7-Майға",
+  },
+  {
+    id: 13,
+    type: "video",
+    image: "https://img.youtube.com/vi/NdueSNV-OoA/maxresdefault.jpg",
+    videoUrl: "https://youtube.com/shorts/NdueSNV-OoA",
+    title: "12-сәуір Біз тауға шықтық",
+  },
+  {
+    id: 14,
+    type: "video",
+    image: "https://img.youtube.com/vi/iCEYFYB5wxM/maxresdefault.jpg",
+    videoUrl: "https://youtube.com/shorts/iCEYFYB5wxM",
+    title: "Өз қолымызбен",
+  },
+  {
+    id: 15,
+    image: "/photos/IMG-20260426-WA0010.jpg",
+    title: "Ерекше сұлулық",
+  },
+  {
+    id: 16,
+    image: "/photos/IMG-20260604-WA0035.jpg",
+    title: "03.06.2026. Туған күн",
+  },
+  {
+    id: 17,
+    image: "/photos/20260611_184023.jpg",
+    title: "Мұғалім спектакльінен",
+  },
 ];
