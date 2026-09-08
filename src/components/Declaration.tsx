@@ -137,7 +137,6 @@ export default function Declaration() {
               <p className="text-sm text-slate-500">Рахманберді</p>
               <p className="mt-2 text-2xl">✍️</p>
             </div>
-
             <div>
               <p className="text-sm text-slate-500">Балғын</p>
               <p className="mt-2 text-2xl">✍️</p>

@@ -94,4 +94,16 @@ export const galleryPhotos = [
     image: "/photos/20260611_184023.jpg",
     title: "Мұғалім спектакльінен",
   },
+  {
+    id: 18,
+    image: "/photos/IMG_2745.JPG",
+    title: "15.08.2026. Бірге Көлсайға барған күніміз",
+  },
+  {
+    id: 19,
+    type: "video",
+    image: "https://img.youtube.com/vi/mvXxYKkV4yc/maxresdefault.jpg",
+    videoUrl: "https://youtube.com/shorts/mvXxYKkV4yc",
+    title: "Бірге тамақтану",
+  },
 ];
