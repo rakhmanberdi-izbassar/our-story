@@ -3,7 +3,7 @@ import LoveCounter from "./components/LoveCounter";
 import Timeline from "./components/Timeline";
 import Gallery from "./components/Gallery";
 import MusicSection from "./components/MusicSection";
-import VoiceMessage from "./components/VoiceMessage";
+// import VoiceMessage from "./components/VoiceMessage";
 import LoveReasons from "./components/LoveReasons";
 import TimeCapsule from "./components/TimeCapsule";
 import SecretLetter from "./components/SecretLetter";
@@ -21,7 +21,7 @@ export default function App() {
         <Timeline />
         <Gallery />
         <MusicSection />
-        <VoiceMessage />
+        {/* <VoiceMessage /> */}
         <LoveReasons />
         <TimeCapsule />
         <SecretLetter />

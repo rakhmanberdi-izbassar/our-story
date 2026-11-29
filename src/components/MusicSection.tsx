@@ -30,7 +30,7 @@ export default function MusicSection() {
               style={{ borderRadius: "16px" }}
               width="100%"
               height="152"
-              src="https://music.yandex.kz/iframe/album/35610918"
+              src="https://music.yandex.ru/iframe/album/5445468/track/41530069"
             >
               Яндекс Музыкадан{" "}
               <a href="https://music.yandex.kz/album/35610918?utm_source=web&utm_medium=copy_link">

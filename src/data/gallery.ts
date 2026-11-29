@@ -96,14 +96,22 @@ export const galleryPhotos = [
   },
   {
     id: 18,
+    type: "video",
+    image: "https://img.youtube.com/vi/NkDjErIq96g/maxresdefault.jpg",
+    videoUrl: "https://youtube.com/shorts/NkDjErIq96g",
+    title: "Бізге бір жыл толды",
+  },
+  {
+    id: 19,
     image: "/photos/IMG_2745.JPG",
     title: "15.08.2026. Бірге Көлсайға барған күніміз",
   },
   {
-    id: 19,
+    id: 20,
     type: "video",
     image: "https://img.youtube.com/vi/mvXxYKkV4yc/maxresdefault.jpg",
     videoUrl: "https://youtube.com/shorts/mvXxYKkV4yc",
     title: "Бірге тамақтану",
   },
+  
 ];

@@ -2,8 +2,7 @@ export default function LoveCounter() {
   const startDate = new Date("2025-07-15");
   const today = new Date();
 
-  const diffTime = today.getTime() - startDate.getTime();
-  const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+ 
 
   return (
     <section className="px-6 py-16">
@@ -25,7 +24,7 @@ export default function LoveCounter() {
             </p>
 
             <h3 className="mt-3 text-2xl font-semibold text-slate-900">
-              {diffDays} күн ❤️
+              502 күн 
             </h3>
           </div>
 
@@ -33,7 +32,7 @@ export default function LoveCounter() {
             <p className="text-xs tracking-[0.3em] text-rose-400">Мағынасы</p>
 
             <h3 className="mt-3 text-2xl font-semibold text-slate-900">
-              Біз әлі де біргеміз
+              Бізде бәрі бітті
             </h3>
           </div>
         </div>
