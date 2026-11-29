@@ -1,7 +1,4 @@
 export default function LoveCounter() {
-  const startDate = new Date("2025-07-15");
-  const today = new Date();
-
  
 
   return (
