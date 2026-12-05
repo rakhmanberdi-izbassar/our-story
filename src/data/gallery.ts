@@ -113,5 +113,12 @@ export const galleryPhotos = [
     videoUrl: "https://youtube.com/shorts/mvXxYKkV4yc",
     title: "Бірге тамақтану",
   },
+  {
+    id: 21,
+    type: "video",
+    image: "https://img.youtube.com/vi/ROubZtSSqKI/maxresdefault.jpg",
+    videoUrl: "https://youtu.be/ROubZtSSqKI",
+    title: "Соңғы видео",
+  },
   
 ];

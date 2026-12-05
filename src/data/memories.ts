@@ -109,4 +109,12 @@ export const memories: MemoryItem[] = [
 Ал ең әдемі сәттеріміз әлі алда деп сенемін. 🤍`,
     image: "https://img.youtube.com/vi/NkDjErIq96g/maxresdefault.jpg",
   },
+  {
+    id: 13,
+    date: "10 қараша 2026",
+    title: "Бізде бәрі бітті",
+    description:
+      `Сенгісіз, бірақ солай...`,
+    image: "https://img.youtube.com/vi/ROubZtSSqKI/maxresdefault.jpg",
+  }
 ];
